@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Abstract purple and blue lights",
+      "imageUrl": "https://images.unsplash.com/photo-1626908013351-800ddd734b8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzY0MTA1NTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "2",
+      "description": "Team collaborating around a table",
+      "imageUrl": "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHRlYW18ZW58MHx8fHwxNzY0MTM2MDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business team"
+    },
+    {
+      "id": "3",
+      "description": "Upward trending stock chart on a screen",
+      "imageUrl": "https://images.unsplash.com/photo-1734503937317-3b88a42ac50c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaW5hbmNlJTIwZ3Jvd3RofGVufDB8fHx8MTc2NDEzNjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "finance growth"
+    },
+    {
+      "id": "4",
+      "description": "A person writing on a whiteboard",
+      "imageUrl": "https://images.unsplash.com/photo-1758873268180-d95d10c86588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwbGFubmluZyUyMHN0cmF0ZWd5fGVufDB8fHx8MTc2NDEzNjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planning strategy"
+    },
+    {
+      "id": "5",
+      "description": "Cityscape at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1727433121928-93e7a5b1cfb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx1cmJhbiUyMGZ1dHVyZXxlbnwwfHx8fDE3NjQxMzYwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban future"
+    },
+    {
+      "id": "6",
+      "description": "Network of connected nodes",
+      "imageUrl": "https://images.unsplash.com/photo-1545987796-200677ee1011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnbG9iYWwlMjBjb25uZWN0aW9ufGVufDB8fHx8MTc2NDEzNjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "global connection"
+    },
+    {
+      "id": "7",
+      "description": "Close-up of a computer motherboard",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzY0MTM2MDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware technology"
+    },
+    {
+      "id": "8",
+      "description": "Lightbulb with a brain inside",
+      "imageUrl": "https://images.unsplash.com/photo-1596749853719-e6aa1dc2eabe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbm5vdmF0aW9uJTIwY3JlYXRpdml0eXxlbnwwfHx8fDE3NjQxMzYwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "innovation creativity"
+    },
+    {
+      "id": "9",
+      "description": "Customer service representative with a headset",
+      "imageUrl": "https://images.unsplash.com/photo-1553775282-20af80779df7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjdXN0b21lciUyMHN1cHBvcnR8ZW58MHx8fHwxNzY0MDU3NTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "customer support"
+    },
+    {
+      "id": "10",
+      "description": "A rocket launching",
+      "imageUrl": "https://images.unsplash.com/photo-1629019621373-e5087c90067b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncm93dGglMjBzdGFydHVwfGVufDB8fHx8MTc2NDEzNjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "growth startup"
+    }
+  ]
 }
